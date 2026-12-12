@@ -1,5 +1,5 @@
 import catLaptop from '../assets/cat-laptop.png'
-import { links } from '../data'
+// import { links } from '../data'
 
 const note = 'absolute hidden px-3 py-1 font-hand text-lg shadow-sm md:block'
 
