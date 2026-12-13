@@ -1,3 +1,4 @@
+import { FaGithub } from 'react-icons/fa'
 import { links, navItems } from '../data'
 
 export default function Navbar() {
@@ -14,9 +15,16 @@ export default function Navbar() {
                     ))}
                 </ul>
 
-                <div className="flex items-center gap-3">
-                    <a href={links.github} target="_blank" rel="noreferrer" className="hover:text-indigo-brand">
-                        GitHub
+                <div className="ml-auto flex items-center gap-3">
+                    <a
+                        href={links.github}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label="GitHub"
+                        className="order-last border-2 border-ink p-1.5 hover:bg-ink hover:text-paper sm:order-none sm:px-3"
+                    >
+                        <FaGithub className="h-5 w-5 sm:hidden" aria-hidden="true" />
+                        <span className="hidden sm:inline">GitHub</span>
                     </a>
                     {links.leetcode && (
                         <a href={links.leetcode} target="_blank" rel="noreferrer" className="hover:text-indigo-brand">
@@ -25,7 +33,7 @@ export default function Navbar() {
                     )}
                     <a
                         href="#contact"
-                        className="border-2 border-ink px-3 py-1.5 hover:bg-ink hover:text-paper"
+                        className="hidden border-2 border-ink px-3 py-1.5 hover:bg-ink hover:text-paper sm:block"
                     >
                         Contact
                     </a>

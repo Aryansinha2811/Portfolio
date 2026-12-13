@@ -3,6 +3,7 @@ import catReading from '../assets/cat-reading.png'
 import { clientWork, featured } from '../data'
 import ClientCard from './ClientCard'
 import FolderCard from './FolderCard'
+import Reveal from './Reveal'
 
 export default function Projects() {
     return (
@@ -24,9 +25,12 @@ export default function Projects() {
                 </h3>
                 <img src={catApproved} alt="Approved!" className="w-40 shrink-0 origin-bottom motion-safe:animate-tap sm:w-56" />
             </div>
+
             <div className="mt-6 grid gap-6 md:grid-cols-2">
                 {clientWork.map((project) => (
-                    <ClientCard key={project.title} project={project} />
+                    <Reveal key={project.title} className="grid">
+                        <ClientCard project={project} />
+                    </Reveal>
                 ))}
             </div>
         </section>
